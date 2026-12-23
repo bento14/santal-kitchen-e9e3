@@ -1,5 +1,6 @@
 import os
 
+# Beginner Santal 33-inspired recipe; grams sum to exactly 100.0g.
 ENTRY = """Santal 33, Kitchen-Table Version (100g, ~20% parfum)
 You need: 0.01g scale, amber bottle, gloves. Tare bottle; weigh in: perfumer's alcohol 80.0g; sandalwood oil/Ebanol 7.0g; Atlas cedar 3.0g; methyl ionone (iris) 2.2g; Iso E Super 2.0g; ambroxan 1.8g; leather accord (Suederal) 1.2g; cardamom CO2 0.8g; alpha-ionone (violet) 0.8g; cypriol (papyrus) 0.7g; galaxolide musk 0.5g. Total 100.0g.
 1) Dissolve ambroxan in the alcohol in a warm (not hot) water bath. 2) Add woods, musk, leather, papyrus; swirl. Then iris/violet; cardamom last. Cap, shake 1 min. Label with date.
